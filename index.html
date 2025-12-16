@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Nacional de Apoyo Carlos Manzo</title>
+
+  <!-- MOBILE FIRST / RESPONSIVE -->
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* HEADER */
+    header {
+      background:#944d03;
+      color: #fff;
+      padding: 15px;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-registro {
+      display: block;
+      margin: 15px auto 0 auto;
+      background: #e30052;
+      color: #fff;
+      padding: 12px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      width: 80%;
+      text-align: center;
+    }
+
+    /* SLIDER */
+    .slider {
+      position: relative;
+      height: 260px;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: sliderAnim 12s infinite;
+    }
+
+    .slide h2 {
+      background:#e30052;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 20px;
+    }
+
+    .slide:nth-child(1) {
+      background-image: url('slide1.jpg');
+      animation-delay: 0s;
+    }
+
+    .slide:nth-child(2) {
+      background-image: url('slide2.jpg');
+      animation-delay: 4s;
+    }
+
+    .slide:nth-child(3) {
+      background-image: url('slide3.jpg');
+      animation-delay: 8s;
+    }
+
+    @keyframes sliderAnim {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* MAIN */
+    main {
+      padding: 30px 20px;
+    }
+
+    main h2 {
+      font-size: 22px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #944d03 ;
+      color: #fff;
+      text-align: center;
+      padding: 20px 15px;
+      font-size: 14px;
+    }
+
+    /* DESKTOP */
+    @media (min-width: 768px) {
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      header h1 {
+        font-size: 20px;
+        margin: 0;
+        text-align: left;
+      }
+
+      nav ul {
+        flex-direction: row;
+        gap: 20px;
+        margin: 0;
+      }
+
+      .btn-registro {
+        width: auto;
+        margin: 0;
+        padding: 10px 18px;
+      }
+
+      .slide h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <!-- HEADER -->
+  <header>
+    <div class="logo-container">
+   
+      <span>Red Nacional de Apoyo Carlos Manzo</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes">Quiénes Somos</a></li>
+        <li><a href="#legado">Legado</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <a href="https://forms.gle/uHCbbnVoQuMQRhYW6" class="btn-registro">Registrarte</a>
+      <a href="https://www.facebook.com/profile.php?id=61583871232269" target="_blank" aria-label="Facebook" style="color:#fff; font-size:22px; text-decoration:none;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24H12.82v-9.294H9.692V11.01h3.128V8.309c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.696h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- SLIDER ANIMADO -->
+  <section class="slider" id="inicio">
+    <div class="slide">
+      <h2>Únete como voluntario en la<br>Red Nacional de Apoyo a Carlos Manzo</h2>
+      
+    </div>
+    <div class="slide">
+       <img src="ChatGPT_Image_24_nov_2025__17_49_04-removebg-preview.png" alt="" width="250">
+
+    </div>
+    <div class="slide">
+            <h2>Movimiento del pueblo por la justicia,<br>la dignidad y la participación social</h2>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main>
+    <!-- CTA PRINCIPAL -->
+    <section id="cta-voluntario" style="text-align:center; margin-bottom:40px;">
+      <h2>Súmate como voluntario</h2>
+      <p>Tu participación fortalece este movimiento ciudadano y mantiene vivo el legado de Carlos Manzo.</p>
+      <a href="https://forms.gle/uHCbbnVoQuMQRhYW6" target="_blank" style="display:inline-block; background:#e30052; color:#fff; padding:14px 28px; border-radius:6px; text-decoration:none; font-weight:bold;">
+        Súmate como voluntario
+      </a>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes">
+      <h2>¿Quiénes Somos?</h2>
+      <p>
+        Nosotros estamos apoyando el legado de Carlos Manzo a través de la<br>
+        <strong>Red Nacional de Apoyo Carlos Manzo</strong>.
+      </p>
+      <p>
+        Esta red es un esfuerzo ciudadano, social y pacífico, creada para respaldar los principios que Carlos Manzo defendió:
+      </p>
+      <ul>
+        <li>Justicia</li>
+        <li>Participación ciudadana</li>
+        <li>Combate a la corrupción</li>
+        <li>Organización del pueblo sin intereses personales ni económicos</li>
+      </ul>
+      <p>
+        La <strong>Red Nacional de Apoyo Carlos Manzo</strong> no solicita dinero, no pertenece a ningún partido político y no representa intereses ajenos al movimiento ciudadano.
+      </p>
+      <p>
+        Nuestro compromiso es mantener vivo su legado y fortalecer la participación social en todo el país.
+      </p>
+    </section>
+
+    <!-- LEGADO -->
+    <section id="legado">
+      <h2>Legado de Carlos Manzo</h2>
+      <p><strong>Objetivo:</strong> Honrar su memoria y explicar su impacto.</p>
+      <ul>
+        <li>Breve semblanza</li>
+        <li>Principios que defendió</li>
+        <li>Su vínculo con el <strong>Movimiento del Sombrero</strong></li>
+        <li>Mensaje de respeto y continuidad de su legado</li>
+      </ul>
+    </section>
+
+    <!-- PRINCIPIOS Y VALORES -->
+    <section id="principios">
+      <h2>Principios y Valores</h2>
+      <p><strong>Objetivo:</strong> Dejar claros los límites y la ética del movimiento.</p>
+      <ul>
+        <li>Justicia y verdad</li>
+        <li>Participación ciudadana</li>
+        <li>Transparencia</li>
+        <li>No violencia</li>
+        <li>No corrupción</li>
+        <li>Independencia política</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2025 Red Nacional de Apoyo Carlos Manzo<br />
+      Movimiento ciudadano, independiente y sin fines de lucro.
+    </p>
+  </footer>
+
+</body>
+</html>
